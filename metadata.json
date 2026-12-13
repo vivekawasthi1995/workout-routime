@@ -1,0 +1,6 @@
+{
+  "name": "Core 15 — Hardcore Core Circuit Timer",
+  "description": "A mobile-first 15-minute gym core circuit interval timer PWA with Session A & B routines, audio and haptic cues, and Screen Wake Lock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
